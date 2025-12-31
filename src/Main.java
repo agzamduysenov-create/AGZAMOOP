@@ -26,7 +26,7 @@ public class Main {
 
         System.out.println();
 
-        Shelter s1 = new Shelter("Happy Paws", "Astana", 15);
+        Shelter s1 = new Shelter("Happy Paws", "astana", 15);
         Shelter s2 = new Shelter("Animal Care", "Almaty", 30);
 
         s1.Info();

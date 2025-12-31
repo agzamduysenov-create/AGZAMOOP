@@ -27,7 +27,7 @@ class Animal {
 
     public void checkAdoptionStatus() {
         if (adopted) {
-            System.out.println(name + " is already adopted");
+            System.out.println(name + " is Already adopted");
         } else {
             System.out.println(name + " is available for adoption");
         }

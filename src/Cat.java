@@ -12,7 +12,7 @@ class Cat extends Animal {
 
     @Override
     public void Info() {
-        System.out.println("Cat: " + getName() + ", Age: " + getAge() + ", Color: " + color + ", Adopted: " + isAdopted());
+        System.out.println("Cat: " + getName() + ", age: " + getAge() + ", Color: " + color + ", Adopted: " + isAdopted());
     }
 
     @Override

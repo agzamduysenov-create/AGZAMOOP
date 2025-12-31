@@ -16,7 +16,7 @@ class Adopter extends Person {
 
     public void checkEligibility() {
         if (getAge() >= 18) {
-            System.out.println(getName() + " is eligible to adopt pets");
+            System.out.println(getName() + " is Eligible to adopt pets");
         } else {
             System.out.println(getName() + " is NOT eligible to adopt pets");
         }

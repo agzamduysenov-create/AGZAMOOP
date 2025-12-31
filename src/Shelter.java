@@ -104,7 +104,7 @@ class Shelter {
     }
 
     public void Info() {
-        System.out.println("Shelter: " + name + ", Location: " + location + ", Capacity: " + capacity);
+        System.out.println("Shelter: " + name + ", location: " + location + ", Capacity: " + capacity);
     }
 
     @Override

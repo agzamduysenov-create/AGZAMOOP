@@ -21,7 +21,7 @@ class Person {
 
     @Override
     public String toString() {
-        return "Person: " + name + ", Age: " + age;
+        return "person: " + name + ", Age: " + age;
     }
 
     @Override
