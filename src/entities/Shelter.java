@@ -1,6 +1,8 @@
+package entities;
+
 import java.util.ArrayList;
 
-class Shelter {
+public class Shelter {
     private String name;
     private String location;
     private int capacity;

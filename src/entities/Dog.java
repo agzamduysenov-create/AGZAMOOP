@@ -1,4 +1,6 @@
-class Dog extends Animal {
+package entities;
+
+public class Dog extends Animal {
     private String breed;
 
     public Dog(String name, int age, String breed) {

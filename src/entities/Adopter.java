@@ -1,4 +1,6 @@
-class Adopter extends Person {
+package entities;
+
+public class Adopter extends Person {
     private int adoptedPets;
 
     public Adopter(String name, int age, int adoptedPets) {

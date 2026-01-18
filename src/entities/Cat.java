@@ -1,4 +1,6 @@
-class Cat extends Animal {
+package entities;
+
+public class Cat extends Animal {
     private String color;
 
     public Cat(String name, int age, String color) {

@@ -1,4 +1,6 @@
-class Animal {
+package entities;
+
+public class Animal {
     private String name;
     private int age;
     private boolean adopted;
